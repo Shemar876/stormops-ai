@@ -1,0 +1,19 @@
+{
+  "name": "stormops-backend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.2",
+    "nanoid": "^5.1.5",
+    "@azure/storage-blob": "^12.26.0",
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.1"
+  }
+}
